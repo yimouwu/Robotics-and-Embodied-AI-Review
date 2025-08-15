@@ -1147,7 +1147,7 @@ These formats can be classified as **"object model description files in robot si
 </a>
 
 #####
-> 关于本仓库的知识讨论，或者任何其他问题,欢迎联系吴贻谋（25'fall CUHK 医学院外科系 MPhil，方向为机器人（医疗）与具身智能）微信：yimouwu777 或者 邮箱：yimouwu0@gmail.com
+> 关于本仓库的知识讨论，或者任何其他问题,欢迎联系吴贻谋（25'fall CUHK 医学院外科系 MPhil，方向为机器人（医疗手术）与具身智能）微信：yimouwu777 或 邮箱：yimouwu0@gmail.com
 
 # 👍 Citation <a id="citation"></a>
 
