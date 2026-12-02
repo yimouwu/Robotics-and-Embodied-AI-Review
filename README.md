@@ -127,6 +127,7 @@
 # 0. Useful Info - 优质资源链接 <a id="links"></a>
 
 ###### - [Awesome-Embodied-AI](https://github.com/yunlongdong/Awesome-Embodied-AI) - 具身经典开源项目
+###### - [Awesome Embodied AI（BotsTest）](https://github.com/fendouai/awesome-embodied-ai) - 英中双语具身智能资源索引，涵盖机器人硬件、软件、模型、数据集与评测。
 ###### - [Xbot具身知识库](https://yv6uc1awtjc.feishu.cn/wiki/WPTzw9ON0ivIVrkLjVocNZh8nLf?from=from_copylink) - Xbot具身智能知识库
 ###### - [Embodied-AI-Guide](https://github.com/tianxingchen/Embodied-AI-Guide) - 具身智能系统性学习指南
 ###### - [具身智能招贤榜](https://github.com/StarCycle/Awesome-Embodied-AI-Job) - 业界学界招聘信息
